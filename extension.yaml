@@ -4,7 +4,7 @@ lifecycle:
   data_migrations: []
 extension_id: flowsteward.google-ads
 kind: tool_provider
-version: 1.0.5
+version: 1.0.6
 runtime:
   contract_version: extension_host_v2
   compatibility:
@@ -126,10 +126,10 @@ python_requirements:
   - sha256:68e62fe11f30d5ca8289242866f0a5291402d8529ca2178ab8afc5c9694ae890
   - sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf
 - name: cryptography
-  version: 51.0.0
+  version: 51.0.1
   hashes:
-  - sha256:007677e0c867b98b5c94e1e907a8414deb35df684af772cffde4b02b78e898ee
-  - sha256:d377381691102a232e35e8f9a2e43db430e059c62a4b39c747826e630ad694c4
+  - sha256:51cc4746ce08b4c6eb6d923e2951e020f4caf4f42a9859a9e24a6fa9ca448536
+  - sha256:aed7bd2c5880af4e8dca50e56433c2f796a024fd6320f6eec904e228fccecae9
 - name: flowsteward-extension-sdk
   version: 0.5.0
   hashes:

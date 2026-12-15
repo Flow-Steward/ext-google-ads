@@ -4,7 +4,7 @@ lifecycle:
   data_migrations: []
 extension_id: flowsteward.google-ads
 kind: tool_provider
-version: 1.0.6
+version: 1.0.7
 runtime:
   contract_version: extension_host_v2
   compatibility:
@@ -147,10 +147,10 @@ python_requirements:
   hashes:
   - sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e
 - name: pyyaml
-  version: 6.0.3
+  version: 6.0.5
   hashes:
-  - sha256:9149cad251584d5fb4981be1ecde53a1ca46c891a79788c0df828d2f166bda28
-  - sha256:ba1cc08a7ccde2d2ec775841541641e4548226580ab850948cbfda66a1befcdc
+  - sha256:aabd838ca752102019b47c6306198daae637831f1baa181ffbeb6d4f14ac612d
+  - sha256:16aa9de7f6e3f71936a4bd131b00fe968a35c5964ae7a2af6395c69686860426
 - name: referencing
   version: 0.37.0
   hashes:

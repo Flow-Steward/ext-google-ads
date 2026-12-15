@@ -1,7 +1,7 @@
-# Google Ads 1.0.6
+# Google Ads 1.0.7
 
-- Update the bundled `cryptography` wheels for Linux AMD64 and ARM64 to 51.0.1.
+- Update PyYAML to 6.0.5 in the Linux AMD64 and ARM64 bundles and CI.
 
 See ACCEPTANCE.md and COMPATIBILITY.md for installed and live acceptance status.
 
-[Changes since v1.0.5](https://github.com/Flow-Steward/ext-google-ads/compare/v1.0.5...v1.0.6)
+[Changes since v1.0.6](https://github.com/Flow-Steward/ext-google-ads/compare/v1.0.6...v1.0.7)

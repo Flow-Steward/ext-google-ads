@@ -1,7 +1,5 @@
-# Google Ads 1.0.7
+# Google Ads 1.0.8
 
-- Update PyYAML to 6.0.5 in the Linux AMD64 and ARM64 bundles and CI.
+- Update rpds-py to 2026.12.2 in both Linux runtime packages and repeat the existing package and test checks.
 
-See ACCEPTANCE.md and COMPATIBILITY.md for installed and live acceptance status.
-
-[Changes since v1.0.6](https://github.com/Flow-Steward/ext-google-ads/compare/v1.0.6...v1.0.7)
+[Changes since v1.0.7](https://github.com/Flow-Steward/ext-google-ads/compare/v1.0.7...v1.0.8)
